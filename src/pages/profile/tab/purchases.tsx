@@ -67,9 +67,9 @@ export function ProfileTabPurchases() {
             {/* Изображение */}
             <div className="flex flex-1 gap-6">
               <img
-                src={purchase.productImage}
+                src={import.meta.env.BASE_URL + purchase.productImage}
                 alt={purchase.productName}
-                className="bg-grayscale-300 w-25 h-25 md:w-[140px] md:h-[140px] object-cover shrink-0 -mr-2 md:mr-10"
+                className="bg-grayscale-300 w-25 h-25 md:w-[8.75rem] md:h-[8.75rem] object-cover shrink-0 -mr-2 md:mr-10"
               />
 
               {/* Средняя колонка */}

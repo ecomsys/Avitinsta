@@ -33,7 +33,7 @@ export default function Breadcrumbs({ breadcrumbs }: BreadcrumbsProps) {
                 >
                   {crumb.title}
                 </Link>
-                <span className="text-grayscale-700 text-[12px] mx-2">/</span>
+                <span className="text-grayscale-700 text-[0.75rem] mx-2">/</span>
               </>
             ) : (
               <span className="text-grayscale-700 font-medium ag-h12 sm:ag-h9">

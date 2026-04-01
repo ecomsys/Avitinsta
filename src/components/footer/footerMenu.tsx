@@ -15,7 +15,7 @@ export default function FooterMenu({ heading, items }: FooterMenuProps) {
   const [isOpen, setIsOpen] = useState(true);
 
   return (
-    <div className="footer-widget flex flex-col gap-[10px] mb-2 sm:mb-0">
+    <div className="footer-widget flex flex-col gap-[0.625rem] mb-2 sm:mb-0">
       <button
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
@@ -23,18 +23,18 @@ export default function FooterMenu({ heading, items }: FooterMenuProps) {
       >
         <h2 className="ag-h4 xl:ag-h2 font-normal sm:font-medium sm:text-[#0f172a] text-black mb-2">{heading}</h2>
         <svg
-          className={`min-[440px]:hidden h-4 w-4 transition-transform duration-200 ${
+          className={`min-[27.5rem]:hidden h-4 w-4 transition-transform duration-200 ${
             isOpen ? "rotate-180" : "rotate-0"
           }`}
         >
-          <use href="/icons/symbol/sprite.svg#open" />
+          <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#open`} />
         </svg>
       </button>
 
       {/* Меню */}
       <ul
         className={`flex flex-col gap-6 ${
-          isOpen ? "flex" : "hidden min-[440px]:flex"
+          isOpen ? "flex" : "hidden min-[27.5rem]:flex"
         }`}
       >
         {items.map((item) => (

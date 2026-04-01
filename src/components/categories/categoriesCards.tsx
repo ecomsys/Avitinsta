@@ -19,7 +19,7 @@ export function Card({ id, title, image, link }: CardProps) {
       >
         <img
           loading="lazy"
-          src={image}
+          src={import.meta.env.BASE_URL + image}
           alt={title}
           className="
             w-full h-full object-cover
@@ -65,7 +65,7 @@ export function CardTall({ id, title, image, link }: CardProps) {
       >
         <img
           loading="lazy"
-          src={image}
+          src={import.meta.env.BASE_URL + image}
           alt={title}
           className="
             w-full h-full object-cover

@@ -26,7 +26,7 @@ export function UniversalTabs({ tabs, activeKey, onChange }: TabsProps) {
         <button
           key={tab.key}
           onClick={() => handleClick(tab.key)}
-          className={`min-h-9.5 rounded-xl flex items-center px-[9px] sm:px-6 cursor-pointer ${
+          className={`min-h-9.5 rounded-xl flex items-center px-[0.5625rem] sm:px-6 cursor-pointer ${
             currentTab === tab.key
               ? "text-secondary border bg-grayscale-white border-grayscale-300 "
               : "text-grayscale-300 hover:text-grayscale-500"

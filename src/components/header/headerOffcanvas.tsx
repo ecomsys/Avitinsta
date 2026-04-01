@@ -32,8 +32,8 @@ export default function HeaderOffcanvas({ items }: HeaderOffcanvasProps) {
       <button
         onClick={() => setIsOpen(true)}        
       >
-        <svg preserveAspectRatio="none" className="w-10 h-[15px] sm:w-7.5 sm:h-3 cursor-pointer">
-          <use href='/icons/symbol/sprite.svg#burger' />
+        <svg preserveAspectRatio="none" className="w-10 h-[0.9375rem] sm:w-7.5 sm:h-3 cursor-pointer">
+          <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#burger`} />
         </svg>
       </button>
 
@@ -48,11 +48,11 @@ export default function HeaderOffcanvas({ items }: HeaderOffcanvasProps) {
           className={styles.offcanvasClose}
         >
           <svg className="w-7.5 h-7.5">
-            <use href="/icons/symbol/sprite.svg#close" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
           </svg>
         </button>
 
-        <ul className="flex flex-col gap-[28px] sm:gap-[25px]">
+        <ul className="flex flex-col gap-[1.75rem] sm:gap-[1.5625rem]">
           {items.map((item) => (
             <MenuItem key={item.title} {...item} />
           ))}

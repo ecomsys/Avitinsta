@@ -52,12 +52,12 @@ export function ProfileTabs({ userId, mode, setActiveTab }: ProfileTabsProps) {
               // === Private Mode ===
               return `min-h-9.5 rounded-xl flex items-center ${
                 isActive
-                  ? "text-secondary border px-[9px] sm:px-6  bg-grayscale-white border-grayscale-300"
+                  ? "text-secondary border px-[0.5625rem] sm:px-6  bg-grayscale-white border-grayscale-300"
                   : "text-grayscale-300 hover:text-grayscale-500 border border-transparent bg-transparent"
               }`;
             } else {
               // === Public Mode ===
-              return `min-h-9.5 rounded-xl flex items-center px-[9px] sm:px-6 ${
+              return `min-h-9.5 rounded-xl flex items-center px-[0.5625rem] sm:px-6 ${
                 isActive
                   ? "text-secondary border bg-grayscale-white border-grayscale-300"
                   : "text-grayscale-300 border border-grayscale-300 bg-white"
@@ -68,7 +68,7 @@ export function ProfileTabs({ userId, mode, setActiveTab }: ProfileTabsProps) {
           <div className="flex gap-1 sm:gap-2 items-center">
             {tab.icon && (
               <svg className="w-6 h-6 aspect-square inline-block">
-                <use href={`/icons/symbol/sprite.svg#${tab.icon}`} />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#${tab.icon}`} />
               </svg>
             )}
             <span className="ag-h7 sm:ag-h4 font-medium">{tab.label}</span>

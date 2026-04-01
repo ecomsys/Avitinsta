@@ -177,7 +177,7 @@ export function CheckoutFinish() {
 
             {option.image && (
               <img
-                src={option.image}
+                src={import.meta.env.BASE_URL + option.image}
                 alt={option.method}
                 className="w-auto h-full max-h-10"
               />
@@ -213,7 +213,7 @@ export function CheckoutFinish() {
           <button
             onClick={handleSubmit}
             disabled={loading}
-            className={`min-h-[56px] bg-black text-white py-3 px-6 mt-5 ${
+            className={`min-h-[3.5rem] bg-black text-white py-3 px-6 mt-5 ${
               loading ? "opacity-50 cursor-not-allowed" : "hover:opacity-80"
             }`}
           >

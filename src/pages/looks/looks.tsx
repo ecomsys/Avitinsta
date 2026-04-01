@@ -96,8 +96,8 @@ export function Looks() {
           По вашему запросу ничего не найдено
         </div>
       ) : (
-        <div className="px-0 md:px-[50px] xl:px-[200px]">
-          <div className="flex flex-col gap-10 sm:gap-[65px] md:gap-[85px]">
+        <div className="px-0 md:px-[3.125rem] xl:px-[12.5rem]">
+          <div className="flex flex-col gap-10 sm:gap-[4.0625rem] md:gap-[5.3125rem]">
             {/* Добавим плавную анимацию при удалении образа */}
             <AnimatePresence>
               {looks.map((look) => (

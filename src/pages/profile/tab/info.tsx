@@ -121,7 +121,7 @@ export function ProfileTabInfo() {
                   updateField("gender", g.value as "male" | "female")
                 }
               />
-              <span className="w-6 h-6 border-[2px] border-secondary flex-shrink-0 peer-checked:border-black peer-checked:bg-black transition-colors" />
+              <span className="w-6 h-6 border-[0.125rem] border-secondary flex-shrink-0 peer-checked:border-black peer-checked:bg-black transition-colors" />
               <span className="ag-h4 text-secondary">{g.label}</span>
             </label>
           ))}
@@ -234,7 +234,7 @@ export function ProfileTabInfo() {
           <button
             onClick={handleSave}
             disabled={isSaving}
-            className="w-full flex items-center justify-center px-7.5 py-3 bg-secondary min-h-[56px] hover:opacity-90 cursor-pointer"
+            className="w-full flex items-center justify-center px-7.5 py-3 bg-secondary min-h-[3.5rem] hover:opacity-90 cursor-pointer"
           >
             <span className="text-grayscale-white font-medium ag-h6">
               {isSaving ? "Сохраняется..." : "Сохранить"}

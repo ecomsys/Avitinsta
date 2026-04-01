@@ -18,21 +18,25 @@ export default function Header() {
       {/* container */}
       <div className="site-container">
         {/* header row */}
-        <div className="min-h-[100px] flex items-center justify-between ">
+        <div className="min-h-[6.25rem] flex items-center justify-between ">
           {/* Left side */}
           <div className="flex items-center flex-shrink-0 gap-6 md:gap-7.5 xl:gap-10">
             <HeaderOffCanvas items={menuItems} />
 
             <Link
-              to="/"
-              className="flex items-center overflow-hidden h-11 w-[140px] min-[365px]:w-[150px] min-[380px]:w-[170px]"
+              to="/menu"
+              className="relative flex items-center overflow-hidden h-11 w-[8.75rem] min-[22.8125rem]:w-[9.375rem] min-[23.75rem]:w-[10.625rem]"
             >
               <img
-                className="w-full h-full object-cover"
-                src="/images/logo-placeholder.png"
+                className="w-full h-full object-contain"
+                src={`${import.meta.env.BASE_URL}images/logo-placeholder.png`}
                 alt="Логотип"
                 loading="lazy"
               ></img>
+
+              <h2 className="absolute z-10 top-0 left-0 w-full h-full flex items-center justify-center">
+                <span>меню</span>
+              </h2>
             </Link>
           </div>
 
@@ -40,33 +44,20 @@ export default function Header() {
           <div className="flex items-center gap-2 sm:gap-5 flex-shrink-0 ml-1">
             <Button
               to="/sell"
-              className="max-[576px]:hidden min-h-11 bg-black text-grayscale-white px-7.5 hover:opacity-80"
+              className="max-[36rem]:hidden min-h-11 bg-black text-grayscale-white px-7.5 hover:opacity-80"
             >
               Продать
             </Button>
             <div className="flex items-center gap-2 sm:gap-5 translate-x-2.5 sm:translate-x-0">
-              <div className="flex items-center gap-1 min-[350px]:gap-2 sm:gap-5 flex-shrink-0">
-                {/* Кнопки войти и выйти */}
-                {/* {user ? (
-                  <button
-                    onClick={handleLogout}
-                    aria-label="Выйти"
-                    title="Выйти"
-                    className="block w-7.5 h-7.5 cursor-pointer"
-                  >
-                    <svg className="w-full h-full fill-none stroke-black stroke-1">
-                      <use href={`/icons/symbol/sprite.svg#`} />
-                    </svg>
-                  </button>
-                ) : ( */}
+              <div className="flex items-center gap-1 min-[21.875rem]:gap-2 sm:gap-5 flex-shrink-0">                
                 <button
                   onClick={openAuth}
                   aria-label="Профиль"
                   title={user ? "Перейти в профиль" : "Войти"}
                   className="relative block w-7.5 h-7.5 cursor-pointer"
                 >
-                  <svg className="w-full h-full fill-none stroke-black stroke-[1.2px]">
-                    <use href={`/icons/symbol/sprite.svg#user`} />
+                  <svg className="w-full h-full fill-none stroke-black ">
+                    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#user`} />
                   </svg>
 
                   {/* Галочка, если пользователь авторизован */}
@@ -89,8 +80,8 @@ export default function Header() {
                   title="Избранные товары"
                   className="relative block w-7.5 h-7.5 cursor-pointer"
                 >
-                  <svg className="w-full h-full fill-none stroke-black stroke-[1.7px]">
-                    <use href="/icons/symbol/sprite.svg#like" />
+                  <svg className="w-full h-full fill-none stroke-black ">
+                    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#like`} />
                   </svg>
 
                   {favouritesItems.length > 0 && (
@@ -107,8 +98,8 @@ export default function Header() {
                   title="Перейти в корзину"
                   className="relative flex items-center justify-center w-7.5 h-7.5 rounded-full"
                 >
-                  <svg className="w-full h-full fill-none stroke-black stroke-[1.2px]">
-                    <use href={`/icons/symbol/sprite.svg#cart`} />
+                  <svg className="w-full h-full fill-none stroke-black stroke-[0.075rem]">
+                    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#cart`} />
                   </svg>
 
                   {totalCount > 0 && (

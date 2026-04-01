@@ -221,7 +221,7 @@ export function ProductAdd() {
                           </span>
                           {selected && (
                             <svg className="h-5 w-5 shrink-0">
-                              <use href="/icons/symbol/sprite.svg#done" />
+                              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#done`} />
                             </svg>
                           )}
                         </>
@@ -273,7 +273,7 @@ export function ProductAdd() {
               className="relative aspect-square rounded-xl bg-grayscale-100 overflow-hidden"
             >
               <img
-                src={URL.createObjectURL(img)}
+                src={import.meta.env.BASE_URL + URL.createObjectURL(img)}
                 className="object-cover w-full h-full"
               />
               <button
@@ -283,7 +283,7 @@ export function ProductAdd() {
               >
                 {/* red button svg */}
                 <svg className="h-5 w-5 sm:h-7 sm:w-7 shrink-0">
-                  <use href="/icons/symbol/sprite.svg#close_red" />
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close_red`} />
                 </svg>
               </button>
             </div>
@@ -296,7 +296,7 @@ export function ProductAdd() {
             >
               <input {...getInputProps()} />
               <svg className="h-[25%] w-[25%] shrink-0">
-                <use href="/icons/symbol/sprite.svg#img" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#img`} />
               </svg>
               <span className="text-secondary font-medium ag-h10 sm:ag-h6">
                 Загрузить
@@ -340,7 +340,7 @@ export function ProductAdd() {
             Описание
           </span>
           <textarea
-            className="w-full py-2.5 rounded-lg px-2.5 min-h-[183px] placeholder:ag-h8 text-secondary placeholder:text-grayscale-500 border border-[#e5e5e5] focus:border-grayscale-500 outline-none resize-none"
+            className="w-full py-2.5 rounded-lg px-2.5 min-h-[11.4375rem] placeholder:ag-h8 text-secondary placeholder:text-grayscale-500 border border-[#e5e5e5] focus:border-grayscale-500 outline-none resize-none"
             placeholder="Опишите состояние, дефекты, особенности"
             value={form.description}
             onChange={(e) => updateField("description", e.target.value)}
@@ -412,7 +412,7 @@ export function ProductAdd() {
           <button
             onClick={handleSubmit}
             disabled={!isFormValid()}
-            className={`min-h-13 sm:max-w-[307px] w-full bg-secondary inline-flex items-center justify-center no-underline cursor-pointer 
+            className={`min-h-13 sm:max-w-[19.1875rem] w-full bg-secondary inline-flex items-center justify-center no-underline cursor-pointer 
     ${!isFormValid() ? "opacity-50 cursor-not-allowed" : "hover:opacity-80"}
   `}
           >
@@ -423,7 +423,7 @@ export function ProductAdd() {
           {/* назад */}
           <button
             onClick={goBack}
-            className="min-h-13 sm:max-w-[122px] w-full border border-grayscale-300 inline-flex items-center justify-center hover:opacity-80 cursor-pointer "
+            className="min-h-13 sm:max-w-[7.625rem] w-full border border-grayscale-300 inline-flex items-center justify-center hover:opacity-80 cursor-pointer "
           >
             <span className="text-grayscale-700 whitespace-nowrap">Назад</span>
           </button>

@@ -31,7 +31,7 @@ export function DesktopFooter({
                 lookLiked ? "fill-red-500 stroke-red-500" : "fill-none stroke-secondary"
               }`}
             >
-              <use href="/icons/symbol/sprite.svg#heart" />
+              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#heart`} />
             </svg>
             <span className="ag-h7 text-secondary font-medium">{formatCountRu(lookLikesCount)}</span>
           </button>
@@ -39,7 +39,7 @@ export function DesktopFooter({
           {/* Количество комментариев */}
           <div className="flex items-center gap-2">
             <svg className="w-7.5 h-7.5">
-              <use href="/icons/symbol/sprite.svg#comment" />
+              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#comment`} />
             </svg>
             <span className="ag-h7 text-grayscale-700 font-medium">{formatCountRu(commentsCount)}</span>
           </div>
@@ -52,7 +52,7 @@ export function DesktopFooter({
               bookmarked ? "fill-blue-500 stroke-blue-500" : "fill-none stroke-secondary"
             }`}
           >
-            <use href="/icons/symbol/sprite.svg#bookmark" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#bookmark`} />
           </svg>
         </button>
       </div>

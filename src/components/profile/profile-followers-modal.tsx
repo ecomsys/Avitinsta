@@ -75,7 +75,7 @@ export default function FollowersModal({
     // Затемнение фона + центрирование модалки
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-transparent sm:bg-black/50">
       <div
-        className={`${styles.hFullHeaderMinus} absolute bottom-0 sm:relative sm:mx-4 sm:max-w-[786px] xl:max-w-[886px] h-full max-h-[95%] w-full bg-fon pt-15 px-4 sm:px-10 xl:pt-22.5 xl:pl-22.5 xl:pr-22.5 flex flex-col gap-5`}
+        className={`${styles.hFullHeaderMinus} absolute bottom-0 sm:relative sm:mx-4 sm:max-w-[49.125rem] xl:max-w-[55.375rem] h-full max-h-[95%] w-full bg-fon pt-15 px-4 sm:px-10 xl:pt-22.5 xl:pl-22.5 xl:pr-22.5 flex flex-col gap-5`}
       >
         {/* Кнопка закрытия модального окна */}
         <button
@@ -83,7 +83,7 @@ export default function FollowersModal({
           className="absolute top-0 right-4 sm:top-17 sm:right-10 xl:right-15 w-9 h-9 sm:w-7 sm:h-7 flex items-center justify-center text-gray-500 hover:text-gray-900 cursor-pointer"
         >
           <svg className="w-9 h-9 sm:w-7 sm:h-7">
-            <use href="/icons/symbol/sprite.svg#close" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
           </svg>
         </button>
 
@@ -95,7 +95,7 @@ export default function FollowersModal({
           {/* Кнопка поиска */}
           <button onClick={onSubmit} aria-label="Search">
             <svg className="w-4 h-4 text-grayscale-825">
-              <use href="/icons/symbol/sprite.svg#search" />
+              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#search`} />
             </svg>
           </button>
 
@@ -132,7 +132,7 @@ export default function FollowersModal({
             <div key={f.id} className="flex justify-between items-center gap-3">
               <div className="flex items-center gap-5">
                 <img
-                  src={f.avatar}
+                  src={import.meta.env.BASE_URL + f.avatar}
                   alt={f.name}
                   className="w-15 h-15 rounded-full object-cover"
                 />
@@ -149,7 +149,7 @@ export default function FollowersModal({
               {/* Кнопка подписки */}
               <Button
                 onClick={() => toggleFollow(f.id)}
-                className={`cursor-pointer px-3 py-1 ag-h7 sm:ag-h6 min-w-[122px] sm:min-w-[153px] min-h-[48px] ${
+                className={`cursor-pointer px-3 py-1 ag-h7 sm:ag-h6 min-w-[7.625rem] sm:min-w-[9.5625rem] min-h-[3rem] ${
                   f.isFollowing
                     ? "bg-gray-200 text-gray-800"
                     : "bg-secondary text-white hover:opacity-90"

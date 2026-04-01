@@ -24,12 +24,12 @@ export function LooksHeader({
       </h1>
 
       {/* Блок поиска */}
-      <div className="order-3 w-full md:order-2 md:flex-1 md:ml-[60px] md:mr-[100px] lg:ml-[100px] lg:mr-[125px]">
-        <div className="rounded-full px-3 min-h-[36px] sm:min-h-[42px] lg:min-h-[46px] border border-gray-300 flex items-center gap-2 sm:gap-3">
+      <div className="order-3 w-full md:order-2 md:flex-1 md:ml-[3.75rem] md:mr-[6.25rem] lg:ml-[6.25rem] lg:mr-[7.8125rem]">
+        <div className="rounded-full px-3 min-h-[2.25rem] sm:min-h-[2.625rem] lg:min-h-[2.875rem] border border-gray-300 flex items-center gap-2 sm:gap-3">
           {/* Кнопка поиска */}
           <button onClick={onSubmit} aria-label="Search">
             <svg className="w-7.5 h-7.5 text-grayscale-500">
-              <use href="/icons/symbol/sprite.svg#search" />
+              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#search`} />
             </svg>
           </button>
 
@@ -48,12 +48,12 @@ export function LooksHeader({
       <div className="order-2 ml-auto lg:ml-0 flex items-center gap-5">
         <button onClick={onAdd} className="w-7.5 h-7.5 lg:w-10 lg:h-10 rounded-full bg-black flex items-center justify-center cursor-pointer hover:opacity-80">
           <svg className="w-6 h-6 text-white">
-            <use href="/icons/symbol/sprite.svg#add_r" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#add_r`} />
           </svg>
         </button>
         <button onClick={onDelete} className="cursor-pointer hover:opacity-80 w-10 h-10">
           <svg className="w-7.5 h-7.5 lg:w-10 lg:h-10">
-            <use href="/icons/symbol/sprite.svg#close" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
           </svg>
         </button>
       </div>

@@ -33,8 +33,8 @@ export default function StarRating({
             <use
               href={
                 isFilled
-                  ? "/icons/symbol/sprite.svg#star_f"
-                  : "/icons/symbol/sprite.svg#star_e"
+                  ? import.meta.env.BASE_URL + "icons/symbol/sprite.svg#star_f"
+                  : import.meta.env.BASE_URL + "icons/symbol/sprite.svg#star_e"
               }
             />
           </svg>

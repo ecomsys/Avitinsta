@@ -92,9 +92,9 @@ export function ProfileTabAds() {
             {/* Левая колонка: изображение */}
             <div className="flex flex-1 gap-6">
               <img
-                src={ad.image}
+                src={import.meta.env.BASE_URL + ad.image}
                 alt={ad.title}
-                className="bg-grayscale-300 w-25 h-25 md:w-[140px] md:h-[140px] object-cover shrink-0 -mr-2 md:mr-10"
+                className="bg-grayscale-300 w-25 h-25 md:w-[8.75rem] md:h-[8.75rem] object-cover shrink-0 -mr-2 md:mr-10"
               />
 
               {/* Средняя колонка */}
@@ -114,13 +114,13 @@ export function ProfileTabAds() {
                 <div className="flex gap-3 items-center mt-0.5">
                   <div className="flex gap-1 items-center text-gray-500">
                     <svg className="w-4.5 h-4.5 inline-block fill-none stroke-grayscale-700">
-                      <use href="/icons/symbol/sprite.svg#view" />
+                      <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#view`} />
                     </svg>
                     <span className="ag-h8 text-grayscale-700">{ad.views}</span>
                   </div>
                   <div className="flex gap-1 items-center text-gray-500">
                     <svg className="w-4.5 h-4.5 inline-block fill-none stroke-grayscale-700">
-                      <use href="/icons/symbol/sprite.svg#like" />
+                     <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#like`} />
                     </svg>
                     <span className="ag-h8 text-grayscale-700">{ad.likes}</span>
                   </div>

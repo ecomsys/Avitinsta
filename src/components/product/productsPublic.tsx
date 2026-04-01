@@ -63,7 +63,7 @@ export default function ProductsPublic({
           onClick={handleShowAll}
           disabled={loading}
           className="
-            hidden sm:flex mt-4 lg:mt-0 px-10 min-w-[101px]
+            hidden sm:flex mt-4 lg:mt-0 px-10 min-w-[6.3125rem]
             border border-solid border-secondary
             text-secondary min-h-11 ag-h8
             items-center justify-center

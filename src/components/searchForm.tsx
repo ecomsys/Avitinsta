@@ -39,7 +39,7 @@ export default function SearchForm({
       <div className="rounded-full px-3 py-3 border border-grayscale-300 bg-white flex items-center gap-3 focus-within:border-grayscale-700">
         <button type="submit" aria-label="Search">
           <svg className="w-4 h-4">
-            <use href="/icons/symbol/sprite.svg#search" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#search`} />
           </svg>
         </button>
 

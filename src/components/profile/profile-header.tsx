@@ -93,7 +93,7 @@ export function ProfileHeader({
         <div className="flex gap-8">
           <div className="flex-shrink-0 relative">
             <img
-              src={user.avatar}
+              src={import.meta.env.BASE_URL + user.avatar}
               alt={user.name}
               className="w-26 h-26 rounded-full object-cover border-2 border-gray-200 bg-grayscale-500"
             />
@@ -104,7 +104,7 @@ export function ProfileHeader({
               {mode !== "private" && user.verified && (
                 <div title="Аккаунт пользователя подтвержден !">
                   <svg className="w-8 h-8 aspect-square inline-block">
-                    <use href="/icons/symbol/sprite.svg#done" />
+                    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#done`} />
                   </svg>
                 </div>
               )}
@@ -129,7 +129,7 @@ export function ProfileHeader({
         {mode !== "private" && (
           <Button
             onClick={handleFollowClick}
-            className={`self-start px-4 cursor-pointer ag-h8 min-h-11 font-medium min-w-[150px] ${
+            className={`self-start px-4 cursor-pointer ag-h8 min-h-11 font-medium min-w-[9.375rem] ${
               isPublicFollowing
                 ? "bg-grayscale-300 text-secondary"
                 : "bg-secondary text-grayscale-white hover:opacity-90"
@@ -185,7 +185,7 @@ export function ProfileHeader({
               className="relative w-20 sm:w-25 aspect-square rounded-xl overflow-hidden bg-grayscale-100"
             >
               <img
-                src={p.src}
+                src={import.meta.env.BASE_URL + p.src}
                 alt="photo"
                 className="w-full h-full object-cover"
               />
@@ -196,7 +196,7 @@ export function ProfileHeader({
                   className="absolute top-1 right-1 text-white rounded-full w-5 h-5 flex items-center justify-center cursor-pointer hover:opacity-80"
                 >
                   <svg className="h-4 w-4 shrink-0">
-                    <use href="/icons/symbol/sprite.svg#close_red" />
+                    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close_red`} />
                   </svg>
                 </button>
               )}
@@ -216,9 +216,9 @@ export function ProfileHeader({
               <input {...getInputProps()} />
               <div className="flex flex-col items-center gap-2">
                 <svg className="h-7.5 w-7.5 shrink-0 opacity-40">
-                  <use href="/icons/symbol/sprite.svg#img_l" />
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#img_l`} />
                 </svg>
-                <span className="text-[9px] text-secondary font-medium">
+                <span className="text-[0.5625rem] text-secondary font-medium">
                   Загрузить
                 </span>
               </div>

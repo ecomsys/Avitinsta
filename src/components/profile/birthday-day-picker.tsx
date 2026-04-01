@@ -72,7 +72,7 @@ export function BirthDatePicker({
         onClick={() => setIsOpen(true)}
         placeholder="ДД.ММ.ГГГГ"
         className="
-           w-full rounded-lg px-2.5 min-h-[45px]
+           w-full rounded-lg px-2.5 min-h-[2.8125rem]
           placeholder:ag-h8 text-secondary
           placeholder:text-grayscale-500
           border border-[#e5e5e5]
@@ -81,7 +81,7 @@ export function BirthDatePicker({
         "
         style={{
           boxShadow:
-            "0 1px 1px 0 rgba(0,0,0,0.1), 1px 0 1px 0 rgba(0,0,0,0.1), -1px 0 1px 0 rgba(0,0,0,0.1), 0 -1px 1px 0 rgba(0,0,0,0.1)",
+            "0 0.0625rem 0.0625rem 0 rgba(0,0,0,0.1), 0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), -0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), 0 -0.0625rem 0.0625rem 0 rgba(0,0,0,0.1)",
         }}
       />
 

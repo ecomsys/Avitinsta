@@ -45,84 +45,84 @@
 }
 
 @utility ag-w1 {
-    @apply text-[48px] leading-[1.17] font-semibold font-inter;
+    @apply text-[3rem] leading-[1.17] font-semibold font-inter;
 }
 
 @utility ag-w10 {
-    @apply text-[40px] leading-[1.17] font-normal font-inter;
+    @apply text-[2.5rem] leading-[1.17] font-normal font-inter;
 }
 @utility ag-w11 {
-    @apply text-[48px] leading-[1.17] font-normal font-inter;
+    @apply text-[3rem] leading-[1.17] font-normal font-inter;
 }
 
 @utility ag-c1 {
-    @apply text-[12px] leading-[1.333] font-inter;
+    @apply text-[0.75rem] leading-[1.333] font-inter;
 }
 
 @utility ag-h1 {
-    @apply text-[28px] leading-[1.286] font-inter;
+    @apply text-[1.75rem] leading-[1.286] font-inter;
 }
 
 @utility ag-w22 {
-    @apply text-[30px] leading-[1.25] font-inter;
+    @apply text-[1.875rem] leading-[1.25] font-inter;
 }
 
 
 @utility ag-w2 {
-    @apply text-[32px] leading-[1.25] font-inter;
+    @apply text-[2rem] leading-[1.25] font-inter;
 }
 
 
 @utility ag-w3 {
-    @apply text-[36px] leading-[1.17] font-semibold font-inter;
+    @apply text-[2.25rem] leading-[1.17] font-semibold font-inter;
 }
 
 @utility ag-w4 {
-    @apply text-[36px] leading-[1.25] font-inter;
+    @apply text-[2.25rem] leading-[1.25] font-inter;
 }
 
 @utility ag-h2 {
-    @apply text-[24px] leading-[1.333] font-inter;
+    @apply text-[1.5rem] leading-[1.333] font-inter;
 }
 
 @utility ag-h3 {
-    @apply text-[20px] leading-[1.4] font-inter;
+    @apply text-[1.25rem] leading-[1.4] font-inter;
 }
 
 @utility ag-h4 {
-    @apply text-[18px] leading-[1.333] font-inter;
+    @apply text-[1.125rem] leading-[1.333] font-inter;
 }
 
 @utility ag-h5 {
-    @apply text-[17px] leading-[1.333] font-inter;
+    @apply text-[1.0625rem] leading-[1.333] font-inter;
 }
 
 @utility ag-h6 {
-    @apply text-[16px] leading-[1.5] font-inter;
+    @apply text-[1rem] leading-[1.5] font-inter;
 }
 
 @utility ag-h7 {
-    @apply text-[15px] leading-[1.6] font-inter;
+    @apply text-[0.9375rem] leading-[1.6] font-inter;
 }
 
 @utility ag-h8 {
-    @apply text-[14px] leading-[1.429] font-inter;
+    @apply text-[0.875rem] leading-[1.429] font-inter;
 }
 
 @utility ag-h9 {
-    @apply text-[13px] leading-[1.538] font-inter;
+    @apply text-[0.8125rem] leading-[1.538] font-inter;
 }
 
 
 @utility ag-h10 {
-    @apply text-[12px] leading-[1.33] font-inter;
+    @apply text-[0.75rem] leading-[1.33] font-inter;
 }
 
 @utility ag-h12 {
-    @apply text-[10px] leading-[1.2] font-inter;
+    @apply text-[0.625rem] leading-[1.2] font-inter;
 }
 
 
 @utility ag-n1 {
-    @apply text-[12px] leading-[1.33] font-medium font-neoris;
+    @apply text-[0.75rem] leading-[1.33] font-medium font-neoris;
 }

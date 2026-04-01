@@ -29,9 +29,9 @@ export const CheckoutCartItem = ({ item }: Props) => {
       {(seller?.name || seller?.avatar) && (
         <div className="flex items-start gap-2 border-b border-grayscale-100 pb-2 mb-5">
           {seller?.avatar && (
-            <div className="w-[30px] h-[30px] rounded-full overflow-hidden">
+            <div className="w-[1.875rem] h-[1.875rem] rounded-full overflow-hidden">
               <img
-                src={seller.avatar}
+                src={import.meta.env.BASE_URL + seller.avatar}
                 alt={seller?.name ?? "seller"}
                 loading="lazy"
                 className="w-full h-full object-cover"
@@ -59,7 +59,7 @@ export const CheckoutCartItem = ({ item }: Props) => {
         {/* Картинка */}
         {image && (
           <img
-            src={image}
+            src={import.meta.env.BASE_URL + image}
             alt={title ?? "product"}
             loading="lazy"
             className="block w-28 h-28 sm:w-20 sm:h-20 bg-gray-400 shrink-0 object-cover"

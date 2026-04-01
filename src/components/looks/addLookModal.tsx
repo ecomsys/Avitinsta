@@ -77,28 +77,28 @@ export function AddLookModal({ onClose, onSubmit }: AddLookModalProps) {
       className="fixed inset-0 z-50 flex items-center justify-center sm:bg-black/30"
     >
       <div
-        className={`${styles.hiddenScroll} ${styles.hFullHeaderMinus} absolute bottom-0 sm:static bg-fon sm:rounded-xl w-full max-w-full sm:max-w-[634px] xl:max-w-[707px] sm:max-h-[95vh] overflow-y-auto`}
+        className={`${styles.hiddenScroll} ${styles.hFullHeaderMinus} absolute bottom-0 sm:static bg-fon sm:rounded-xl w-full max-w-full sm:max-w-[39.625rem] xl:max-w-[44.1875rem] sm:max-h-[95vh] overflow-y-auto`}
       >
         <div className="flex flex-col gap-6 px-5 pt-5 pb-6 sm:pb-2">
           {/* Dropzone */}
           <div
             {...getRootProps()}
-            className="bg-grayscale-100 border-2 border-solid border-grayscale-700 rounded-xl min-h-[304px] aspect-[659/320] overflow-hidden flex items-center justify-center cursor-pointer"
+            className="bg-grayscale-100 border-2 border-solid border-grayscale-700 rounded-xl min-h-[19rem] aspect-[659/320] overflow-hidden flex items-center justify-center cursor-pointer"
           >
             <input {...getInputProps()} />
 
             {preview ? (
               // Превью загруженного файла
               <img
-                src={preview}
+                src={import.meta.env.BASE_URL + preview}
                 alt="Превью"
                 className="h-full w-full object-cover"
               />
             ) : (
               // Заглушка до загрузки файла
               <div className="flex flex-col items-center gap-5">
-                <svg className="h-[92px] w-[92px] shrink-0 opacity-40 mb-3">
-                  <use href="/icons/symbol/sprite.svg#img_l" />
+                <svg className="h-[5.75rem] w-[5.75rem] shrink-0 opacity-40 mb-3">
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#img_l`} />
                 </svg>
                 <span className="ag-h8 text-grayscale-700">
                   Перетащите сюда фото или видео
@@ -154,7 +154,7 @@ export function AddLookModal({ onClose, onSubmit }: AddLookModalProps) {
             onClick={handleSubmit}
             disabled={isSubmitDisabled}
             className={`
-    max-w-[328px] w-full px-4 py-2 bg-secondary text-white min-h-11 hover:opacity-90 cursor-pointer
+    max-w-[20.5rem] w-full px-4 py-2 bg-secondary text-white min-h-11 hover:opacity-90 cursor-pointer
     ${isSubmitDisabled
       ? "opacity-70 cursor-not-allowed" : ""}`}
           >

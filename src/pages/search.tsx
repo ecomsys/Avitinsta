@@ -88,7 +88,7 @@ export function Search() {
         </div>
       ) : (
         <div className="h-full lg:border-l lg:border-grayscale-100">
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-y-16 gap-x-5 lg:gap-x-7.5 mb-[150px]">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-y-16 gap-x-5 lg:gap-x-7.5 mb-[9.375rem]">
             {products.map((product, index) => (
               <ProductCard key={product.id + index} data={product} />
             ))}

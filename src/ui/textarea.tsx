@@ -21,7 +21,7 @@ export function TextArea({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="w-full resize-none outline-none border border-gray-300 rounded-lg px-2.5 py-2 min-h-[80px] text-secondary placeholder:text-grayscale-500 bg-transparent"
+        className="w-full resize-none outline-none border border-gray-300 rounded-lg px-2.5 py-2 min-h-[5rem] text-secondary placeholder:text-grayscale-500 bg-transparent"
       />
     </label>
   );

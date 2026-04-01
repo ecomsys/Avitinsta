@@ -45,7 +45,7 @@ export function CommentItem({
       <div className={`${isRoot ? "gap-5" : "gap-3 sm:gap-5"} flex`}>
         {/* Аватар пользователя */}
         <img
-          src={user?.avatar || undefined}
+          src={import.meta.env.BASE_URL + user?.avatar || undefined}
           className={`${
             isRoot ? "w-7.5 h-7.5" : "w-6 h-6"
           } rounded-full object-cover bg-gray-300 flex items-center justify-center`}
@@ -84,7 +84,7 @@ export function CommentItem({
               {/* Кнопка лайка */}
               <button
                 onClick={toggleLike}
-                className="absolute top-[2px] sm:-top-5 right-0 w-5.5 h-5.5 hover:opacity-80 cursor-pointer"
+                className="absolute top-[0.125rem] sm:-top-5 right-0 w-5.5 h-5.5 hover:opacity-80 cursor-pointer"
               >
                 <svg
                   className={`w-5.5 aspect-square fill-none stroke-grayscale-300 ${
@@ -93,7 +93,7 @@ export function CommentItem({
                       : ""
                   }`}
                 >
-                  <use href="/icons/symbol/sprite.svg#like" />
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#like`} />
                 </svg>
               </button>
 

@@ -22,7 +22,7 @@ export default function Banner({ data, className = "" }: BannerProps) {
 
   return (
     <div className={`banner mb-5 ${className}`}>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 min-h-[220px]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 min-h-[13.75rem]">
         {/* Левая колонка */}
         {(title || subtitle || (btnText && btnLink)) && (
           <div className="sm:col-span-1 lg:col-span-2 rounded-2xl h-full px-7 py-5 bg-black flex flex-col gap-5">

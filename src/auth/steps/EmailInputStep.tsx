@@ -40,7 +40,7 @@ export function EmailInputStep({ email, setEmail, onNext }: Props) {
   }, [email]);
 
   return (
-    <div className="flex flex-col w-full max-w-[394px]  sm:pt-10">
+    <div className="flex flex-col w-full max-w-[24.625rem]  sm:pt-10">
       {/* Заголовок */}
       <h2 className="ag-w22 lg:ag-w4 font-semibold text-center text-secondary mb-4 sm:mb-5">
         Введите адрес электронной почты
@@ -77,14 +77,14 @@ export function EmailInputStep({ email, setEmail, onNext }: Props) {
 
       {/* Кнопка подтверждения */}
       <button
-        className="w-full min-h-[48px] sm:min-h-[55px] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90"
+        className="w-full min-h-[3rem] sm:min-h-[3.4375rem] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90"
         onClick={handleNext}
       >
         Получить код
       </button>
 
       {/* Политика персональных данных */}
-      <p className="max-w-[392px] ag-n1 text-grayscale-700 mt-3 tracking-[0.08em] text-center">
+      <p className="max-w-[24.5rem] ag-n1 text-grayscale-700 mt-3 tracking-[0.08em] text-center">
         нажимая на кнопку «Получить код», я даю согласие на обработку своих
         персональных данных в соответствии с{" "}
         <Link className="font-semibold hover:text-secondary" to="/policy">

@@ -42,7 +42,7 @@ export default function ProductsHome({ items }: ProductsHomeProps) {
   }, [items]); // зависимость: пересчёт при изменении списка товаров
 
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-y-15 gap-x-4 sm:gap-x-5 lg:gap-x-[6.5%] mb-[150px]">
+    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-y-15 gap-x-4 sm:gap-x-5 lg:gap-x-[6.5%] mb-[9.375rem]">
       {visibleItems.map((product) => (
         <ProductCard key={product.id} data={product} />
       ))}

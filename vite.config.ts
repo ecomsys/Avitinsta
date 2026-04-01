@@ -1,16 +1,25 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import { resolve } from "path";
+import path from "path";
 
 
 // https://vite.dev/config/
 export default defineConfig({  
+  base: "/spa/avitinsta/",
   plugins: [tailwindcss(), react()],
-   resolve: {
+  resolve: {
     alias: {
-      "@": resolve(__dirname, "src"),
+      "@": path.resolve(__dirname, "src"),
     },
+  },
+  server: {
+  open: true,
+    fs: {
+      strict: false, // разрешаем доступ к файловой системе
+    },
+    host: true, // разрешаем все хосты
+    strictPort: true   
   },
 
 })

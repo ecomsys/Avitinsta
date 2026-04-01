@@ -18,13 +18,13 @@ interface SliderProductsListProps {
 // SVG стрелки
 const PrevArrow = () => (
   <svg className="w-8 h-8">
-    <use href="/icons/symbol/sprite.svg#left_r" />
+    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#left_r`} />
   </svg>
 );
 
 const NextArrow = () => (
   <svg className="w-8 h-8">
-    <use href="/icons/symbol/sprite.svg#right_r" />
+    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#right_r`} />
   </svg>
 );
 
@@ -120,9 +120,9 @@ export default function SliderProductsList({
             return `<span class="${className}" style="
                     display: inline-block;
                     transform: scale(${scale});
-                    margin: 0 3px;
-                    width: 9px;
-                    height: 9px;
+                    margin: 0 0.1875rem;
+                    width: 0.5625rem;
+                    height: 0.5625rem;
                     border-radius: 50%;
                     background-color: black;
                 "></span>`;

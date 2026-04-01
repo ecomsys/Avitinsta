@@ -166,11 +166,11 @@ export function CommentsModal({
       onClick={handleOverlayClick}
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/50"
     >
-      <div className="sm:relative w-full sm:max-w-[707px]">
+      <div className="sm:relative w-full sm:max-w-[44.1875rem]">
         {/* Основной контейнер модалки */}
         <div
           id="comments-list-desktop"
-          className={`${styles.hiddenScroll} ${styles.hFullHeaderMinus} px-4 pb-0 pt-7.5 sm:px-0 sm:py-0 bottom-0 fixed sm:static sm:rounded-xl bg-white w-full sm:max-w-[707px] h-[95vh] overflow-hidden flex flex-col sm:overflow-y-auto`}
+          className={`${styles.hiddenScroll} ${styles.hFullHeaderMinus} px-4 pb-0 pt-7.5 sm:px-0 sm:py-0 bottom-0 fixed sm:static sm:rounded-xl bg-white w-full sm:max-w-[44.1875rem] h-[95vh] overflow-hidden flex flex-col sm:overflow-y-auto`}
         >
           {/* Верхний мобильный header */}
           <div className="relative sm:hidden flex flex-col gap-2 items-center pb-4">
@@ -188,7 +188,7 @@ export function CommentsModal({
                 className="cursor-pointer w-5 h-5 rounded-full bg-grayscale-100 flex items-center justify-center text-secondary hover:opacity-80"
               >
                 <svg className="w-4 h-4">
-                  <use href="/icons/symbol/sprite.svg#close" />
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
                 </svg>
               </button>
             </div>
@@ -205,7 +205,7 @@ export function CommentsModal({
             {look?.image && (
               <div className="bg-grayscale-100 w-full aspect-[886/500] hidden sm:block">
                 <img
-                  src={look.image}
+                  src={import.meta.env.BASE_URL + look.image}
                   className="w-full object-cover aspect-[886/500] overflow-hidden"
                 />
               </div>

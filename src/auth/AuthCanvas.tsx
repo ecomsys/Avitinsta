@@ -234,7 +234,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
 
           {/* --- Профиль пользователя --- */}
           {step === "profile" && (
-            <div className="flex flex-col gap-5 sm:gap-7.5 w-full max-w-[431px] pt-10 sm:pt-40">
+            <div className="flex flex-col gap-5 sm:gap-7.5 w-full max-w-[26.9375rem] pt-10 sm:pt-40">
               <h2 className="ag-h2 sm:ag-h1 font-semibold ">
                 Личная информация
               </h2>
@@ -254,7 +254,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                       className="absolute z-40 top-0.5 right-0.5 text-white rounded-full w-6 h-6 flex items-center justify-center cursor-pointer hover:opacity-80"
                     >
                       <svg className="h-6 w-6 shrink-0">
-                        <use href="/icons/symbol/sprite.svg#close_red" />
+                        <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close_red`} />
                       </svg>
                     </button>
                   )}
@@ -272,7 +272,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                     {/* Маска */}
                     <div className="w-full h-full rounded-full overflow-hidden relative">
                       <img
-                        src={avatarSrc}
+                        src={import.meta.env.BASE_URL + avatarSrc}
                         alt="Аватар"
                         className="w-full h-full object-cover"
                       />
@@ -287,7 +287,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                         <div className="absolute inset-0 flex items-center justify-center">
                           <span className="text-white text-2xl font-light">
                             <svg className="h-6 w-6 shrink-0">
-                              <use href="/icons/symbol/sprite.svg#add_r" />
+                              <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#add_r`} />
                             </svg>
                           </span>
                         </div>
@@ -307,7 +307,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                   value={email}
                   name="auth-email-finish"
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full py-2 px-3 sm:py-3 bg-[#f8f8f8] border placeholder:text-grayscale-500 border-grayscale-100 rounded-[8px] focus:outline-none focus:border-grayscale-500"
+                  className="w-full py-2 px-3 sm:py-3 bg-[#f8f8f8] border placeholder:text-grayscale-500 border-grayscale-100 rounded-[0.5rem] focus:outline-none focus:border-grayscale-500"
                 />
               </label>
 
@@ -324,7 +324,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                   autoComplete="off"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full py-2 px-3 sm:py-3 bg-[#f8f8f8] placeholder:text-grayscale-500 border border-grayscale-100 rounded-[8px] focus:outline-none focus:border-grayscale-500"
+                  className="w-full py-2 px-3 sm:py-3 bg-[#f8f8f8] placeholder:text-grayscale-500 border border-grayscale-100 rounded-[0.5rem] focus:outline-none focus:border-grayscale-500"
                 />
               </label>
 
@@ -336,7 +336,7 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                 onChange={() => setMailingAgree((v) => !v)}
                 labeClassName="items-start gap-3"
                 textClassName="ag-h10 sm:ag-h8 text-[#3b220e] leading-5"
-                className="w-4 h-4 sm:w-5 sm:h-5 rounded-[4px] border-grayscale-500"
+                className="w-4 h-4 sm:w-5 sm:h-5 rounded-[0.25rem] border-grayscale-500"
               />
               <Checkbox
                 label="Я подтверждаю, что принимаю условия лицензионного договора, агентского договора и политики обработки персональных данных"
@@ -345,13 +345,13 @@ export default function AuthCanvas({ isOpen, onClose }: AuthCanvasProps) {
                 onChange={() => setPolicyAgree((v) => !v)}
                 labeClassName="items-start gap-3"
                 textClassName="ag-h10 sm:ag-h8 text-[#3b220e] leading-5"
-                className="w-4 h-4 sm:w-5 sm:h-5 rounded-[4px] border-grayscale-500"
+                className="w-4 h-4 sm:w-5 sm:h-5 rounded-[0.25rem] border-grayscale-500"
               />
 
               {/* Кнопка "Продолжить" */}
               <button
                 disabled={isSubmitDisabled}
-                className={`w-full min-h-[48px] sm:min-h-[55px] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90
+                className={`w-full min-h-[3rem] sm:min-h-[3.4375rem] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90
                 ${isSubmitDisabled ? "opacity-50 pointer-events-none" : ""}`}
                 onClick={handleProfileSubmit}
               >

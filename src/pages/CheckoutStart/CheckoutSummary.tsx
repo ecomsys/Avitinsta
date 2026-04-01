@@ -48,7 +48,7 @@ export function CheckoutSummary({
         <button
           disabled={!isFormValid || loading}
           onClick={handleSubmit}
-          className={`min-h-[56px] bg-black text-white py-3 px-6 cursor-pointer mt-5 ${
+          className={`min-h-[3.5rem] bg-black text-white py-3 px-6 cursor-pointer mt-5 ${
             !isFormValid || loading ? "opacity-50 cursor-not-allowed" : "hover:opacity-80"
           }`}
         >

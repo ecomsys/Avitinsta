@@ -53,7 +53,7 @@ export function AddCommentInput({
       }`}
     >
       {/* Поле ввода + кнопка отправки */}
-      <div className="rounded-full px-4 min-h-[46px] border border-gray-300 flex items-center gap-3 focus-within:border-grayscale-500">
+      <div className="rounded-full px-4 min-h-[2.875rem] border border-gray-300 flex items-center gap-3 focus-within:border-grayscale-500">
         <input
           type="text"
           value={text}
@@ -69,8 +69,8 @@ export function AddCommentInput({
           onClick={handleSend}
           className="w-9 h-9 aspect-square cursor-pointer rounded-full border border-grayscale-300 flex items-center justify-center hover:border-secondary"
         >
-          <svg className="w-[8px] h-[14px] text-secondary ml-0.5">
-            <use href="/icons/symbol/sprite.svg#chevron_r" />
+          <svg className="w-[0.5rem] h-[0.875rem] text-secondary ml-0.5">
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#chevron_r`} />
           </svg>
         </button>
       </div>

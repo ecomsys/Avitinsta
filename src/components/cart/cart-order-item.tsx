@@ -12,11 +12,11 @@ const CartOrderItem: React.FC<CartOrderItemProps> = ({ label, value }) => {
         {label}
       </span>
       <span
-        className="flex-1 mx-2 border-transparent translate-y-[-5px]"
+        className="flex-1 mx-2 border-transparent translate-y-[-0.3125rem]"
         style={{
-          height: "1px",
+          height: "0.0625rem",
           backgroundImage:
-            "repeating-linear-gradient(90deg, transparent, transparent 4px, black 2px, black 6px)",
+            "repeating-linear-gradient(90deg, transparent, transparent 0.25rem, black 0.125rem, black 0.375rem)",
         }}
       />
       <span className="whitespace-nowrap ag-h6 font-semibold text-secondary">

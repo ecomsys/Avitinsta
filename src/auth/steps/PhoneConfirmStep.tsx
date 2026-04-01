@@ -146,9 +146,9 @@ export function PhoneConfirmStep({
   };
 
   return (
-    <div className="flex flex-col max-w-[392px] px-5  sm:pt-10">
+    <div className="flex flex-col max-w-[24.5rem] px-5  sm:pt-10">
       {/* Заголовок */}
-      <h2 className="ag-w22 sm:ag-w4 max-w-[250px] mx-auto font-semibold text-center text-secondary mb-4 sm:mb-5">
+      <h2 className="ag-w22 sm:ag-w4 max-w-[15.625rem] mx-auto font-semibold text-center text-secondary mb-4 sm:mb-5">
         Подтвердите номер
       </h2>
 
@@ -178,7 +178,7 @@ export function PhoneConfirmStep({
               autoComplete="off"
               autoCorrect="off"
               spellCheck={false}
-              className={`ag-w10 sm:ag-w11 w-[50px] h-[50px] sm:w-[69px] sm:h-[69px] border border-solid text-center
+              className={`ag-w10 sm:ag-w11 w-[3.125rem] h-[3.125rem] sm:w-[4.3125rem] sm:h-[4.3125rem] border border-solid text-center
                 ${
                   error
                     ? "border-red-500 bg-white text-black"
@@ -215,14 +215,14 @@ export function PhoneConfirmStep({
 
       {/* Подтверждение */}
       <button
-        className="w-full min-h-[48px] sm:min-h-[55px] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90"
+        className="w-full min-h-[3rem] sm:min-h-[3.4375rem] flex cursor-pointer items-center justify-center ag-h7 sm:ag-h6 font-medium bg-black text-white hover:opacity-90"
         onClick={handleConfirm}
       >
         подтвердить номер
       </button>
 
       {/* Политика */}
-      <p className="max-w-[392px] ag-n1 text-grayscale-700 mt-3 tracking-[0.08em] text-center">
+      <p className="max-w-[24.5rem] ag-n1 text-grayscale-700 mt-3 tracking-[0.08em] text-center">
         подтверждая номер телефона, я согласен с{" "}
         <Link className="font-semibold hover:text-secondary" to="/policy">
           политикой обработки персональных данных

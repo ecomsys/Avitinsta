@@ -59,7 +59,7 @@ export function Cart() {
   if (cartItems.length === 0) {
     return (
       <div className="w-full flex justify-center items-center min-h-[88vh] sm:min-h-[85vh] pb-5">
-        <div className="flex flex-col items-center gap-3 max-w-[430px] text-center">
+        <div className="flex flex-col items-center gap-3 max-w-[26.875rem] text-center">
           <h2 className="ag-h1 font-semibold text-secondary">Корзина</h2>
           <p className="ag-h6 font-medium text-[#21212d] mb-6">
             В вашей корзине пока ничего нет, но у нас огромный{" "}
@@ -84,7 +84,7 @@ export function Cart() {
         Корзина
       </h1>
 
-      <div className="flex flex-col md:flex-row md:gap-7.5 xl:gap-[115px] mb-30">
+      <div className="flex flex-col md:flex-row md:gap-7.5 xl:gap-[7.1875rem] mb-30">
         {/* Список товаров */}
         <section className="flex-1">
           {cartItems.map((item) => (
@@ -93,7 +93,7 @@ export function Cart() {
         </section>
 
         {/* Блок с информацией о заказе */}
-        <section className="w-full flex md:w-[235px] lg:w-[285px] xl:w-[317px]">
+        <section className="w-full flex md:w-[14.6875rem] lg:w-[17.8125rem] xl:w-[19.8125rem]">
           <div className="w-full">
             <h2 className="ag-h1 text-brand-secondary font-semibold mb-7.5">
               Заказ
@@ -119,7 +119,7 @@ export function Cart() {
             </div>
 
             <Button
-              className="w-full bg-black text-grayscale-white font-medium min-h-[52px]"
+              className="w-full bg-black text-grayscale-white font-medium min-h-[3.25rem]"
               onClick={handleCheckout}
               disabled={cartItems.length === 0}
             >

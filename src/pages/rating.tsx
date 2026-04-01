@@ -41,7 +41,7 @@ function RatingDistribution({
 
         {/* rating stars */}
 
-        <div className="flex gap-[2px]">
+        <div className="flex gap-[0.125rem]">
           {Array.from({ length: 5 }, (_, index) => {
             const isFilled = index < Math.floor(average);
             return (
@@ -55,8 +55,8 @@ function RatingDistribution({
                 <use
                   href={
                     isFilled
-                      ? "/icons/symbol/sprite.svg#star_b"
-                      : "/icons/symbol/sprite.svg#star_be"
+                      ? import.meta.env.BASE_URL + "icons/symbol/sprite.svg#star_b"
+                      : import.meta.env.BASE_URL +  "icons/symbol/sprite.svg#star_be"
                   }
                 />
               </svg>
@@ -78,11 +78,11 @@ function RatingDistribution({
                 {row.stars}
               </span>
               <svg className="w-4.5 h-4.5 aspect-square inline-block">
-                <use href="/icons/symbol/sprite.svg#star_b" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#star_b`} />
               </svg>
             </div>
 
-            {/* Прогресс-бар: 2px высотой */}
+            {/* Прогресс-бар: 0.125rem высотой */}
             <div className="flex-1 h-0.5 bg-gray-200 rounded-full overflow-hidden">
               <div
                 className="h-full bg-yellow-400"
@@ -170,7 +170,7 @@ function PhotoSlider({
           } ${canNavigate ? "" : " text-transparent"}`}
         >
           <svg className="w-6 h-3">
-            <use href="/icons/symbol/sprite.svg#arrow-left" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#arrow-left`} />
           </svg>
         </button>
 
@@ -180,7 +180,7 @@ function PhotoSlider({
           } ${canNavigate ? "" : " text-transparent"}`}
         >
           <svg className="w-6 h-3">
-            <use href="/icons/symbol/sprite.svg#arrow-right" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#arrow-right`} />
           </svg>
         </button>
       </div>
@@ -209,7 +209,7 @@ function PhotoSlider({
             <div className="aspect-square overflow-hidden bg-grayscale-300 flex items-center justify-center">
               {src && (
                 <img
-                  src={src}
+                  src={import.meta.env.BASE_URL + src}
                   className="w-full h-full object-cover"
                   draggable={false}
                 />
@@ -225,14 +225,14 @@ function PhotoSlider({
           <button
             key={`star-two-${star}`}
             onClick={() => onFilterChange(star as RatingFilter)}
-            className={`px-3 flex items-center gap-1 min-h-[34px] border rounded-full cursor-pointer hover:opacity-70 ${
+            className={`px-3 flex items-center gap-1 min-h-[2.125rem] border rounded-full cursor-pointer hover:opacity-70 ${
               filter === star ? "bg-black text-white" : ""
             }`}
           >
             {star === "all" ? "все" : star}
             {star !== "all" && (
               <svg className="w-3 h-3">
-                <use href="/icons/symbol/sprite.svg#star_b" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#star_b`} />
               </svg>
             )}
           </button>
@@ -279,7 +279,7 @@ function ReviewList({ reviews }: { reviews: SellerReview[] }) {
                 >
                   <img
                     key={idx}
-                    src={photo}
+                    src={import.meta.env.BASE_URL + photo}
                     className="w-full h-full object-cover"
                   />
                 </Link>
@@ -328,7 +328,7 @@ export function SellerRating() {
           className="
       grid
       grid-cols-1
-      lg:grid-cols-[416px_1fr]
+      lg:grid-cols-[26rem_1fr]
       gap-x-10
       gap-y-10     
     "
@@ -337,7 +337,7 @@ export function SellerRating() {
           <div className="flex flex-col gap-9.5 sm:gap-7.5 pt-10">
             <div className="flex items-center gap-4">
               <img
-                src={seller.avatarUrl}
+                src={import.meta.env.BASE_URL + seller.avatarUrl}
                 className="w-15 h-15 rounded-full object-cover"
               />
               <div className="flex flex-col">

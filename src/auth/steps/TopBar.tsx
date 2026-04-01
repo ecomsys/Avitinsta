@@ -16,7 +16,7 @@ export function TopBar({ canGoBack, onBack, onClose }: TopBarProps) {
             aria-label="Назад"
           >
           <svg className="w-5 h-5 aspect-square inline-block">
-            <use href="/icons/symbol/sprite.svg#chevron_l" />
+           <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#chevron_l`} />
           </svg>
           </button>
         )}
@@ -30,7 +30,7 @@ export function TopBar({ canGoBack, onBack, onClose }: TopBarProps) {
           aria-label="Закрыть"
         >
           <svg className="w-8 h-8 aspect-square inline-block">
-            <use href="/icons/symbol/sprite.svg#close" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
           </svg>
         </button>
       </div>

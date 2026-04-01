@@ -33,8 +33,8 @@ export default function StarBlackRating({
             <use
               href={
                 isFilled
-                  ? "/icons/symbol/sprite.svg#star_b"
-                  : "/icons/symbol/sprite.svg#star_be"
+                  ? import.meta.env.BASE_URL + "icons/symbol/sprite.svg#star_b"
+                  : import.meta.env.BASE_URL + "icons/symbol/sprite.svg#star_be"
               }
             />
           </svg>

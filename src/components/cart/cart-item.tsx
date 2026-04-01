@@ -15,14 +15,14 @@ export const CartItem = ({ item }: CartItemProps) => {
   const image = images?.[0] ?? "";
 
   return (
-    <div className="flex flex-col mb-[65px] sm:mb-[70px]">
+    <div className="flex flex-col mb-[4.0625rem] sm:mb-[4.375rem]">
       {/* Продавец */}
       {(seller?.name || seller?.avatar) && (
         <div className="flex items-start gap-2 border-b border-grayscale-100 pb-3 mb-10">
           {seller?.avatar && (
-            <div className="w-[30px] h-[30px] rounded-full overflow-hidden">
+            <div className="w-[1.875rem] h-[1.875rem] rounded-full overflow-hidden">
               <img
-                src={seller.avatar}
+                src={import.meta.env.BASE_URL + seller.avatar}
                 alt={seller?.name ?? "seller"}
                 loading="lazy"
                 className="w-full h-full object-cover"
@@ -48,10 +48,10 @@ export const CartItem = ({ item }: CartItemProps) => {
         {/* Картинка */}
         {image && (
           <img
-            src={image}
+            src={import.meta.env.BASE_URL + image}
             alt={title ?? "product"}
             loading="lazy"
-            className="block w-[112px] h-[112px] lg:w-[138px] lg:h-[142px] bg-gray-400 shrink-0 object-cover"
+            className="block w-[7rem] h-[7rem] lg:w-[8.625rem] lg:h-[8.875rem] bg-gray-400 shrink-0 object-cover"
           />
         )}
 

@@ -100,14 +100,14 @@ export function ProfileTabLooks() {
             >
               {/* IMAGE */}
               <img
-                src={look.image}
+                src={import.meta.env.BASE_URL + look.image}
                 alt={look.description ?? "look"}
                 className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
               />
 
               {/* OVERLAY */}
               <div className="absolute inset-0  flex items-end justify-center pb-5">
-                <div className="flex gap-[20px]">
+                <div className="flex gap-[1.25rem]">
                   {/* LIKE */}
                   <button
                     onClick={(e) => {
@@ -123,7 +123,7 @@ export function ProfileTabLooks() {
                           : "fill-white stroke-white"
                       }`}
                     >
-                      <use href="/icons/symbol/sprite.svg#heart" />
+                      <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#heart`} />
                     </svg>
                     <span className="ag-h6 font-medium">
                       {formatCountRu(likesCountMap[look.id])}
@@ -139,7 +139,7 @@ export function ProfileTabLooks() {
                     className="flex flex-col items-center gap-2 text-white hover:opacity-80 cursor-pointer"
                   >
                     <svg className="w-6 h-6 fill-white">
-                      <use href="/icons/symbol/sprite.svg#comment" />
+                      <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#comment`} />
                     </svg>
                     <span className="ag-h6 font-medium">{formatCountRu(commentsCount)}</span>
                   </button>

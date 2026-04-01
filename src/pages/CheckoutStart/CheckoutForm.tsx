@@ -60,7 +60,7 @@ export function CheckoutForm({
 
               {option.image && (
                 <img
-                  src={option.image}
+                  src={import.meta.env.BASE_URL + option.image}
                   alt={option.method}
                   className="w-auto h-full max-h-10 block"
                 />
@@ -164,7 +164,7 @@ function ThisInput({
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         required={required}
-        className="w-full rounded-lg px-2.5 min-h-[45px] placeholder:ag-h8 text-secondary placeholder:text-grayscale-500 border border-[#e5e5e5] focus:border-grayscale-500 outline-none"
+        className="w-full rounded-lg px-2.5 min-h-[2.8125rem] placeholder:ag-h8 text-secondary placeholder:text-grayscale-500 border border-[#e5e5e5] focus:border-grayscale-500 outline-none"
       />
     </label>
   );
@@ -190,7 +190,7 @@ function ThisTextArea({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
-        className="w-full resize-none outline-none border border-[#e5e5e5] rounded-lg px-2.5 py-2 min-h-[153px] text-secondary placeholder:text-grayscale-500 focus:border-grayscale-500 bg-transparent"
+        className="w-full resize-none outline-none border border-[#e5e5e5] rounded-lg px-2.5 py-2 min-h-[9.5625rem] text-secondary placeholder:text-grayscale-500 focus:border-grayscale-500 bg-transparent"
       />
     </label>
   );

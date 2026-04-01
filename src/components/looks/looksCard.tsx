@@ -42,7 +42,7 @@ export function LookCard({ look }: { look: Look }) {
         <div className="rounded-t-xl border-2 border-grayscale-100 flex items-center justify-between p-5">
           <div className="flex items-center gap-3">
             <img
-              src={user.avatar}
+              src={import.meta.env.BASE_URL + user.avatar}
               className="w-10 h-10 md:w-15 md:h-15 rounded-full object-cover"
             />
             <div className="flex flex-col">
@@ -65,11 +65,11 @@ export function LookCard({ look }: { look: Look }) {
         </div>
 
         {/* Изображение образа */}
-        <div className="bg-grayscale-100 w-full h-[510px]">
+        <div className="bg-grayscale-100 w-full h-[31.875rem]">
           {look.image && (
             <img
-              src={look.image}
-              className="w-full object-cover h-[510px] overflow-hidden"
+              src={import.meta.env.BASE_URL + look.image}
+              className="w-full object-cover h-[31.875rem] overflow-hidden"
             />
           )}
         </div>
@@ -90,7 +90,7 @@ export function LookCard({ look }: { look: Look }) {
                     : "fill-none stroke-secondary"
                 }`}
               >
-                <use href="/icons/symbol/sprite.svg#heart" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#heart`} />
               </svg>
               <span className="ag-h7 text-secondary font-medium">
                 {formatCountRu(likesCount || 0)}
@@ -101,7 +101,7 @@ export function LookCard({ look }: { look: Look }) {
               className="flex items-center gap-2 hover:opacity-80 cursor-pointer"
             >
               <svg className="w-7.5 h-7.5">
-                <use href="/icons/symbol/sprite.svg#comment" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#comment`} />
               </svg>
               <span className="ag-h7 text-secondary font-medium">
                 {formatCountRu(commentsCount || 0)}

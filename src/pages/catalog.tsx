@@ -164,7 +164,7 @@ export function Catalog() {
           <div className={styles.filterCanvasClose}>
             <button onClick={() => setIsFilterOpen(false)}>
               <svg className="w-7.5 h-7.5 cursor-pointer">
-                <use href="/icons/symbol/sprite.svg#close" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#close`} />
               </svg>
             </button>
           </div>
@@ -189,7 +189,7 @@ export function Catalog() {
           onClick={() => setIsFilterOpen(true)}
         >
           <svg className="w-7.5 h-7.5">
-            <use href="/icons/symbol/sprite.svg#filter" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#filter`} />
           </svg>
           <span className="ag-h4 text-grayscale-700 pb-1">Фильтры</span>
         </button>

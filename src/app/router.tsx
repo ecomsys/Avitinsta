@@ -1,6 +1,6 @@
 import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { useAuthUI } from "@/context/use.all";
-
+import { Menu } from "@/pages/menu";
 // Layouts
 import { MainLayout } from "@/layouts/mainlayout";
 import { NoFooterLayout } from "@/layouts/nofooterlayout";
@@ -57,6 +57,7 @@ export function AppRouter() {
         {/* Main layout */}
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/menu" element={<Menu />} />
           <Route path="/catalog" element={<Catalog />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/checkout/start" element={<CheckoutStart />} />

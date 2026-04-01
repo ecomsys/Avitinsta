@@ -141,7 +141,7 @@ function ProductView({
         <ProductGallery images={product.images} />
 
         {/* Основной контент */}
-        <div className="flex flex-col gap-5 lg:max-w-[495px]">
+        <div className="flex flex-col gap-5 lg:max-w-[30.9375rem]">
           {/* Название бренда */}
           <h1 className="ag-w4 text-secondary font-semibold">{product.brand}</h1>
 
@@ -192,7 +192,7 @@ function ProductView({
                   isLiked ? "fill-red-500 stroke-red-500" : "fill-none stroke-amber-400"
                 }`}
               >
-                <use href="/icons/symbol/sprite.svg#like" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#like`} />
               </svg>
             </button>
           </div>
@@ -203,7 +203,7 @@ function ProductView({
               <h3 className="text-secondary ag-h3 mb-1">Продавец</h3>
               <Link to="seller/link" className="group flex items-start gap-2 pb-2">
                 {seller.avatar && (
-                  <img src={seller.avatar} alt={seller.name} className="w-[30px] h-[30px] rounded-full object-cover" />
+                  <img src={import.meta.env.BASE_URL + seller.avatar} alt={seller.name} className="w-[1.875rem] h-[1.875rem] rounded-full object-cover" />
                 )}
                 {seller.rating && (
                   <div>
@@ -228,7 +228,7 @@ function ProductView({
             <Accordion title="Доставка" button={false}>
               <div className="flex gap-3 pt-2">
                 <svg className="h-5 w-5 mt-0.5 shrink-0">
-                  <use href="/icons/symbol/sprite.svg#truck-fast" />
+                  <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#truck-fast`} />
                 </svg>
                 <div className="flex-1 flex flex-col gap-2">
                   <div className="flex flex-row justify-between items-center gap-1 sm:gap-2 mb-2 text-right flex-wrap">

@@ -69,7 +69,7 @@ export function ProfileChat() {
       {/* Хедер чата */}
       <div className="flex items-center gap-5 px-5 py-4 border-b border-gray-300 mb-3">
         <img
-          src={chat.participant.avatar}
+          src={import.meta.env.BASE_URL + chat.participant.avatar}
           alt={chat.participant.name}
           className="w-15 h-15 rounded-full object-cover shrink-0"
         />
@@ -79,7 +79,7 @@ export function ProfileChat() {
             {chat.participant.name}
             {chat.pinned && (
               <svg className="w-4.5 h-4.5 inline-block ml-1.5">
-                <use href="/icons/symbol/sprite.svg#pin" />
+                <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#pin`} />
               </svg>
             )}
           </span>
@@ -96,12 +96,12 @@ export function ProfileChat() {
         className="px-5 py-2 flex items-center gap-2 border border-grayscale-25 rounded-xl mb-5"
         style={{
           boxShadow:
-            "0 1px 1px 0 rgba(0,0,0,0.1), 1px 0 1px 0 rgba(0,0,0,0.1), -1px 0 1px 0 rgba(0,0,0,0.1), 0 -1px 1px 0 rgba(0,0,0,0.1)",
+            "0 0.0625rem 0.0625rem 0 rgba(0,0,0,0.1), 0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), -0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), 0 -0.0625rem 0.0625rem 0 rgba(0,0,0,0.1)",
         }}
       >
         <div className="flex items-center gap-4">
           <img
-            src={chat.product.images[0]}
+            src={import.meta.env.BASE_URL + chat.product.images[0]}
             alt={chat.product.title}
             className="w-15 h-15 rounded-xl object-cover"
           />
@@ -131,10 +131,10 @@ export function ProfileChat() {
               }`} // добавляем зазор, если предыдущий был от того же отправителя
             >
               <div
-                className={`w-full sm:max-w-[318px] xl:max-w-[421px] p-3 rounded-lg  ${
+                className={`w-full sm:max-w-[19.875rem] xl:max-w-[26.3125rem] p-3 rounded-lg  ${
                   isMe
-                    ? "bg-[#08f] text-white max-w-[280px]"
-                    : "bg-grayscale-100 text-secondary max-w-[264px]"
+                    ? "bg-[#08f] text-white max-w-[17.5rem]"
+                    : "bg-grayscale-100 text-secondary max-w-[16.5rem]"
                 }`}
               >
                 <p className="ag-h7 mb-1">{msg.text}</p>
@@ -157,7 +157,7 @@ export function ProfileChat() {
       </div>
 
       {/* Поле ввода + кнопка отправки */}
-      <div className="mb-4 sm:mb-7.5 bg-white rounded-full px-4 min-h-[46px] border border-gray-300 flex items-center gap-3 focus-within:border-grayscale-500">
+      <div className="mb-4 sm:mb-7.5 bg-white rounded-full px-4 min-h-[2.875rem] border border-gray-300 flex items-center gap-3 focus-within:border-grayscale-500">
         <input
           type="text"
           ref={inputRef}
@@ -177,8 +177,8 @@ export function ProfileChat() {
           onClick={sendMessage}
           className="w-9 h-9 aspect-square cursor-pointer rounded-full border border-grayscale-300 flex items-center justify-center hover:border-secondary"
         >
-          <svg className="w-[8px] h-[14px] text-secondary ml-0.5">
-            <use href="/icons/symbol/sprite.svg#chevron_r" />
+          <svg className="w-[0.5rem] h-[0.875rem] text-secondary ml-0.5">
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#chevron_r`} />
           </svg>
         </button>
       </div>

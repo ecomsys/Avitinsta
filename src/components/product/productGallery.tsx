@@ -15,13 +15,13 @@ interface ProductGalleryProps {
 // SVG стрелки
 const PrevArrow = () => (
   <svg className="w-8 h-8">
-    <use href="/icons/symbol/sprite.svg#left_r" />
+    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#left_r`} />
   </svg>
 );
 
 const NextArrow = () => (
   <svg className="w-8 h-8">
-    <use href="/icons/symbol/sprite.svg#right_r" />
+    <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#right_r`} />
   </svg>
 );
 
@@ -61,7 +61,7 @@ export default function ProductGallery({ images }: ProductGalleryProps) {
                 <SwiperSlide className="cursor-pointer" key={index}>
                   <img
                     className="block w-full h-full object-cover overflow-hidden"
-                    src={src}
+                    src={import.meta.env.BASE_URL + src}
                     alt=""
                   />
                 </SwiperSlide>
@@ -98,10 +98,10 @@ export default function ProductGallery({ images }: ProductGalleryProps) {
                     return `<span class="${className}" style="
                       transform: scale(${scale});
                       display: inline-block;
-                      margin: 0 3px;
+                      margin: 0 0.1875rem;
                       background-color: black; 
-                      width: 9px; 
-                      height: 9px; 
+                      width: 0.5625rem; 
+                      height: 0.5625rem; 
                       border-radius: 50%;
                     "></span>`;
                   },
@@ -113,7 +113,7 @@ export default function ProductGallery({ images }: ProductGalleryProps) {
               <SwiperSlide key={index} className="h-full">
                 <img
                   className="block w-full h-full object-cover overflow-hidden"
-                  src={src}
+                  src={import.meta.env.BASE_URL + src}
                   alt=""
                 />
               </SwiperSlide>

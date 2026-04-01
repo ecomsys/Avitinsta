@@ -50,10 +50,10 @@ export function ProfileTabChats() {
             <Link
               to={`/chats/${chat.id}`}
               key={chat.id}
-              className="flex justify-between items-center px-3 pt-[16px]  pb-[26px] sm:px-6 sm:py-[12px] rounded-xl border-solid border border-grayscale-25 shadow-sm hover:bg-gray-50 cursor-pointer"
+              className="flex justify-between items-center px-3 pt-[1rem]  pb-[1.625rem] sm:px-6 sm:py-[0.75rem] rounded-xl border-solid border border-grayscale-25 shadow-sm hover:bg-gray-50 cursor-pointer"
               style={{
                 boxShadow:
-                  "0 1px 1px 0 rgba(0,0,0,0.1), 1px 0 1px 0 rgba(0,0,0,0.1), -1px 0 1px 0 rgba(0,0,0,0.1), 0 -1px 1px 0 rgba(0,0,0,0.1)",
+                  "0 0.0625rem 0.0625rem 0 rgba(0,0,0,0.1), 0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), -0.0625rem 0 0.0625rem 0 rgba(0,0,0,0.1), 0 -0.0625rem 0.0625rem 0 rgba(0,0,0,0.1)",
               }}
             >
              
@@ -61,7 +61,7 @@ export function ProfileTabChats() {
                 {/* Аватар */}
                 <div className="relative shrink-0">
                   <img
-                    src={chat.participant.avatar}
+                    src={import.meta.env.BASE_URL + chat.participant.avatar}
                     alt={chat.participant.name}
                     className="w-10 h-10 sm:w-15 sm:h-15 rounded-full object-cover"
                   />
@@ -77,7 +77,7 @@ export function ProfileTabChats() {
                       {chat.participant.name}
                       {chat.pinned && (
                         <svg className="w-4.5 h-4.5 inline-block ml-1.5">
-                          <use href="/icons/symbol/sprite.svg#pin" />
+                          <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#pin`} />
                         </svg>
                       )}
                     </span>
@@ -91,7 +91,7 @@ export function ProfileTabChats() {
                   </div>
 
             
-                  <div className="flex gap-2 justify-between items-center max-h-[12px] sm:max-h-[16px]">
+                  <div className="flex gap-2 justify-between items-center max-h-[0.75rem] sm:max-h-[1rem]">
                     <span className="text-grayscale-300 font-medium ag-h9 leading-4">
                       {lastMessage.text}
                     </span>

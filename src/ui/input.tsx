@@ -14,7 +14,7 @@ export const Input = ({
   return (    
     <>
       {label && (
-        <label className="font-medium text-sm text-[#272727] text-[15px]">
+        <label className="font-medium text-sm text-[#272727] text-[0.9375rem]">
           {label}
         </label>
       )}
@@ -23,7 +23,7 @@ export const Input = ({
         type={format}
         name={label}
         className={`         
-          w-full h-[45px]
+          w-full h-[2.8125rem]
           border border-solid border-[#e5e5e5]
           rounded-lg px-3
           text-sm text-[#272727]

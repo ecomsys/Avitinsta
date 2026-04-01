@@ -73,7 +73,7 @@ export default function ProductCard({
           className="flex sm:hidden items-start gap-2"
         >
           <img
-            src={seller.avatar}
+            src={import.meta.env.BASE_URL + seller.avatar}
             alt={seller.name}
             className="h-6 w-6 rounded-full"
           />
@@ -95,7 +95,7 @@ export default function ProductCard({
           className="block relative overflow-hidden aspect-[171/250] sm:aspect-[210/265] lg:aspect-[264/300]"
         >
           <img
-            src={mainImage}
+            src={import.meta.env.BASE_URL + mainImage}
             alt={title}
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
           />
@@ -107,11 +107,11 @@ export default function ProductCard({
           className="absolute right-3 top-3 flex items-center gap-1 cursor-pointer"
         >
           <svg
-            className={`h-7 w-7 transition-colors stroke-[1.5px] ${
+            className={`h-7 w-7 transition-colors  ${
               liked ? "fill-red-500 stroke-red-500" : "fill-none stroke-black"
             }`}
           >
-            <use href="/icons/symbol/sprite.svg#like" />
+            <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#like`} />
           </svg>
 
           <span className="ag-h9 text-secondary font-medium">{likes}</span>
@@ -141,7 +141,7 @@ export default function ProductCard({
               className="hidden sm:flex flex-col items-center gap-1"
             >
               <img
-                src={seller.avatar}
+                src={import.meta.env.BASE_URL + seller.avatar}
                 alt={seller.name}
                 className="h-6 w-6 rounded-full"
               />

@@ -98,7 +98,7 @@ export function ProfileLayout({ mode }: ModeProps) {
 
       <main className="main">
         <div className="site-container">
-          <div className="pt-7.5 sm:pl-0 sm:pr-0 sm:pt-11 max-w-[1163px] mx-auto xl:pt-26 xl:mb-55 mb-45 w-full">
+          <div className="pt-7.5 sm:pl-0 sm:pr-0 sm:pt-11 max-w-[72.6875rem] mx-auto xl:pt-26 xl:mb-55 mb-45 w-full">
             {/* profile header */}
             <ProfileHeader
               user={uuser}

@@ -24,7 +24,7 @@ export function DesktopHeader({
       <div className="flex items-center gap-3">
         {user?.avatar && (
           <img
-            src={user.avatar}
+            src={import.meta.env.BASE_URL + user.avatar}
             className="w-10 h-10 sm:w-15 sm:h-15 rounded-full object-cover"
           />
         )}

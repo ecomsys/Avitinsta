@@ -24,7 +24,7 @@ export function FaqAccordion({ title, children, open }: FaqAccordionProps) {
             isOpen ? "rotate-0" : "rotate-180"
           }`}
         >
-          <use href="/icons/symbol/sprite.svg#open" />
+          <use href={`${import.meta.env.BASE_URL}icons/symbol/sprite.svg#open`} />
         </svg>
       </button>
 
